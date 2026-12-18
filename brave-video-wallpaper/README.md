@@ -21,6 +21,15 @@ avec horloge et barre de recherche.
 - **Réglages** : vitesse, son, assombrissement, flou, cadrage, horloge, barre de recherche et moteur (Brave Search, Google, DuckDuckGo, Bing, Ecosia).
 - La vidéo se met en pause quand l'onglet n'est pas affiché, pour économiser la batterie.
 
+## Vie privée
+
+- **Aucune collecte de données** : pas de statistiques, pas de traqueur, pas de serveur. Tout reste sur ton ordinateur.
+- Permissions demandées : uniquement `storage` et `unlimitedStorage`, pour garder tes réglages et tes vidéos en local.
+  L'extension n'a **aucun accès** à ton historique, à tes onglets, à tes cookies ou aux sites que tu visites.
+- Une politique de sécurité (CSP) dans `manifest.json` **bloque toute connexion sortante** de la page.
+  Seule exception : les vidéos dont tu colles toi-même un lien, qui sont chargées depuis ce lien.
+- La barre de recherche t'envoie simplement sur le moteur choisi, comme si tu tapais dans la barre d'adresse.
+
 ## Conseils
 
 - Préfère des vidéos en **1080p, sans son, de quelques Mo à ~100 Mo** : elles démarrent plus vite.
