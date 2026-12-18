@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Fond d'écran vidéo – Nouvel onglet",
+  "version": "1.0.0",
+  "description": "Remplace la page Nouvel onglet de Brave par un fond d'écran vidéo (fichiers locaux ou liens).",
+  "permissions": ["storage", "unlimitedStorage"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}

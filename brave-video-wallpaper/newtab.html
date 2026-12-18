@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Nouvel onglet</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <video id="bg" autoplay muted playsinline></video>
+  <div id="overlay"></div>
+
+  <main id="center">
+    <div id="clock">
+      <div id="time"></div>
+      <div id="date"></div>
+    </div>
+    <form id="search">
+      <input id="q" type="search" placeholder="Rechercher sur le web…" autocomplete="off" autofocus>
+    </form>
+  </main>
+
+  <div id="empty" hidden>
+    Aucune vidéo pour l'instant — glisse un fichier vidéo sur la page ou ouvre les paramètres ⚙
+  </div>
+  <div id="drop" hidden>Dépose ta vidéo ici</div>
+  <div id="toast" hidden></div>
+
+  <button id="toggle-settings" title="Paramètres">⚙</button>
+
+  <aside id="settings" aria-hidden="true">
+    <header>
+      <h2>Fond d'écran vidéo</h2>
+      <button id="close-settings" title="Fermer">✕</button>
+    </header>
+
+    <section>
+      <h3>Mes vidéos</h3>
+      <ul id="video-list"></ul>
+      <label class="btn">
+        + Ajouter des fichiers vidéo
+        <input id="file-input" type="file" accept="video/*" multiple hidden>
+      </label>
+      <form id="url-form">
+        <input id="url-input" type="url" placeholder="ou un lien : https://…/video.mp4" required>
+        <button type="submit">Ajouter</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Lecture</h3>
+      <label>Mode
+        <select id="mode">
+          <option value="single">Vidéo choisie, en boucle</option>
+          <option value="random">Aléatoire à chaque onglet</option>
+          <option value="playlist">Playlist (enchaîner)</option>
+        </select>
+      </label>
+      <label>Vitesse <span><input id="speed" type="range" min="0.25" max="2" step="0.25"><output></output></span></label>
+      <label class="check"><input id="muted" type="checkbox"> Couper le son</label>
+    </section>
+
+    <section>
+      <h3>Apparence</h3>
+      <label>Assombrir <span><input id="dim" type="range" min="0" max="0.8" step="0.05"><output></output></span></label>
+      <label>Flou <span><input id="blur" type="range" min="0" max="20" step="1"><output></output></span></label>
+      <label>Cadrage
+        <select id="fit">
+          <option value="cover">Remplir l'écran</option>
+          <option value="contain">Vidéo entière</option>
+        </select>
+      </label>
+      <label class="check"><input id="showClock" type="checkbox"> Afficher l'horloge</label>
+      <label class="check"><input id="showSearch" type="checkbox"> Afficher la recherche</label>
+      <label>Moteur
+        <select id="engine">
+          <option value="brave">Brave Search</option>
+          <option value="google">Google</option>
+          <option value="duckduckgo">DuckDuckGo</option>
+          <option value="bing">Bing</option>
+          <option value="ecosia">Ecosia</option>
+        </select>
+      </label>
+    </section>
+  </aside>
+
+  <script type="module" src="newtab.js"></script>
+</body>
+</html>
