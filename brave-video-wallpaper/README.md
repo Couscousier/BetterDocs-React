@@ -5,11 +5,19 @@ avec horloge et barre de recherche.
 
 ## Installation (2 minutes)
 
-1. Télécharge ce dossier `brave-video-wallpaper` sur ton ordinateur.
+1. Télécharge `brave-video-wallpaper.zip` et décompresse-le dans un dossier que tu ne supprimeras pas
+   (par exemple `Documents/Extensions`). Brave lit l'extension depuis ce dossier : s'il disparaît, l'extension aussi.
 2. Dans Brave, ouvre `brave://extensions`.
 3. Active le **Mode développeur** (interrupteur en haut à droite).
 4. Clique sur **Charger l'extension non empaquetée** et choisis le dossier `brave-video-wallpaper`.
 5. Ouvre un nouvel onglet. Si Brave demande s'il faut garder la page modifiée par l'extension, choisis **Conserver**.
+
+Ça marche aussi dans Chrome, Edge, Opera et Vivaldi (même procédure, via leur page d'extensions).
+
+## Mettre à jour
+
+Remplace les fichiers du dossier par la nouvelle version, puis clique sur ↻ dans `brave://extensions`.
+Tes vidéos et tes réglages sont conservés.
 
 ## Utilisation
 
